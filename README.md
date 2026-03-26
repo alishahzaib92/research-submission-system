@@ -21,3 +21,11 @@ A Laravel-based web application for managing student research submissions and ev
 4. Set database credentials
 5. Run php artisan migrate
 6. Run php artisan serve
+
+## 📸 Screenshots
+
+### Dashboard
+![Dashboard](images/dashboard.png)
+
+### Login Page
+![Login](images/login.png)
